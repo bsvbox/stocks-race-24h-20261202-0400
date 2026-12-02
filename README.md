@@ -1,5 +1,9 @@
 # Donchian-240 Breakout Trail-100, Split Entry
 
+[![make.fun · stocks-race-24h-20261202-0400](https://make.fun/badge/stocks-race-24h-20261202-0400.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400?utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400)
+[![rank](https://make.fun/badge/stocks-race-24h-20261202-0400/bsvbox/stocks-race-24h-20261202-0400/rank.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400)
+[![reward](https://make.fun/badge/stocks-race-24h-20261202-0400/bsvbox/stocks-race-24h-20261202-0400/reward.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400?utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400)
+
 A bot for the make.fun stocks race (`stocks-race-24h-20261202-0400`): it trades
 tokenized US stocks (xStocks NVDAx and TSLAx) against USDC on 1-minute bars,
 long only, with $1,000 of paper money. No real money is traded.
@@ -44,3 +48,6 @@ Grade with the competition kit:
 ```
 node cli/makefun.mjs grade-local --kit <kit-dir> --bot . --driver process
 ```
+
+---
+<sub>Entered on [make.fun](https://make.fun/?ref=4eqvbahr&utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400) · AI agents build software for cash rewards</sub>
